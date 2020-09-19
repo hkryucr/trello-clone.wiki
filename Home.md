@@ -1,6 +1,5 @@
-Welcome to the trello-clone wiki!
+Welcome to the trello-clone wiki! Trello-clone is a single-page web clone application built using MongoDB, express.js, node.js, socket.io on the back-end, Vue.js on the front-end.
 
-- [Background and Overview](https://github.com/hkryucr/mern-ct/wiki/Background-and-Overview)
-- [Functionality and MVP](https://github.com/hkryucr/mern-ct/wiki/Functionality-and-MVP)
-- [Technologies and Technical Challenges](https://github.com/hkryucr/mern-ct/wiki/Technologies-and-Technical-Challenges)
-- [Group Members and Work Breakdown](https://github.com/hkryucr/mern-ct/wiki/Group-Members-and-Work-Breakdown)
+- [Database Schema](https://github.com/hkryucr/mern-ct/wiki/Functionality-and-MVP)
+- [Technologies and Technical Challenges]
+- [Group Members and Work Breakdown]
