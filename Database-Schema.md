@@ -7,7 +7,7 @@
 | `full_name`            | string                | not null               |
 | `email`                | string                | not null               |
 | `password`             | string                | not null               |
-| `board_id`             | Schema.Types.ObjectId |          ref: "boards" |
+| `boards`               | Schema.Types.ObjectId |          ref: "boards" |
 | `created_at`           | date                  | not null               |
 
 ## `boards`
@@ -15,7 +15,7 @@
 |------------------------|-----------|---------------------------|
 | `id`                   | integer   | not null, primary key     |
 | `name`                 | string    | not null, indexed         |
-| `column_id`            | Schema.Types.ObjectId |ref: "columns" |
+| `columns`              | Schema.Types.ObjectId |ref: "columns" |
 | `created_at`           | datetime  | not null                  |
 | `updated_at`           | datetime  | not null                  |
 
@@ -24,7 +24,7 @@
 |------------------------|-----------|---------------------------|
 | `id`                   | integer   | not null, primary key     |
 | `name`                 | string    | not null, indexed         |
-| `task_id`              | Schema.Types.ObjectId |  ref: "tasks" |
+| `tasks`                | Schema.Types.ObjectId |  ref: "tasks" |
 | `created_at`           | datetime  | not null                  |
 | `updated_at`           | datetime  | not null                  |
 
