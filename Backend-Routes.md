@@ -31,4 +31,12 @@
 * `DELETE /api/columns/:id` - removes a column
 
 
+### `tasks`
+* `GET /api/tasks` - returns relevant tasks
+* `GET /api/tasks/:id` - returns single task 
+* `POST /api/tasks` - creates a column -> *** need discussion
+* `PATCH /api/tasks/:id` - edits a task
+* `DELETE /api/tasks/:id` - removes a task
+
+
 
