@@ -20,6 +20,10 @@
 * `GET /api/boards` - returns relevant board  
 * `GET /api/boards/:id` - returns single board 
 * `POST /api/boards` - creates a board -> *** need discussion
+
+## Web Socket
+
+### `EDIT_BOARD`
 * `PATCH /api/boards/:id` - edits a board
 * `DELETE /api/boards/:id` - removes a board
 
