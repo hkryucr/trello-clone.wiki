@@ -36,7 +36,7 @@
 * edit `Columns` - reorder tasks array
 
 ### `MOVE_COLUMN`
-* edit 'Boards' - reorder columns array
+* edit `Boards` - reorder columns array
 
 
 
