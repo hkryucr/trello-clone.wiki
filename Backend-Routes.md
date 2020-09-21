@@ -26,15 +26,17 @@
 * `DELETE /api/boards/:id` - removes a board
 
 ### `CREATE_COLUMN`
-* 
+* add a row into `Columns` db
+* edit `Boards`
 
 ### `UPDATE_TASK`
-* 
+* edit `Columns` db
 
 ### `MOVE_TASK`
-* 
+* edit `Columns` db
 
 ### `MOVE_COLUMN`
+* edit 'Columns' db
 * 
 
 
