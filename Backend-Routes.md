@@ -22,22 +22,22 @@
 
 ## Web Socket
 ### `EDIT_BOARD`
-* `PATCH /api/boards/:id` - edits a board
-* `DELETE /api/boards/:id` - removes a board
+* edits `name` in `Boards`
+* removes `name` in `Boards`
 
 ### `CREATE_COLUMN`
-* add a row into `Columns` db
-* edit `Boards`
+* add a new column into `Columns`
+* edit column attr in `Boards` - push a new column id
 
 ### `UPDATE_TASK`
-* edit `Columns` db
+* edit `Tasks`
 
 ### `MOVE_TASK`
-* edit `Columns` db
+* edit `Columns` - reorder tasks array
 
 ### `MOVE_COLUMN`
-* edit 'Columns' db
-* 
+* edit 'Boards' - reorder columns array
+
 
 
 
