@@ -11,14 +11,13 @@
 3. login/signup
 - footer images **[Jordan]**
 - combine HTML tags / function pattern **[Jordan]**
-- user auth **[Henry - in slow progress]**
+- user auth [testing needed]
 - user auth error handling **[Henry]**
 - frontend validation for inputs
 
 4. Board
 - a lot of things to do 
-- need to work with socket.io **[Anson in progress]**
- - editColumn
- - 
+- need to work with socket.io 
+ - task modal [Anson]
 
 
