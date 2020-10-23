@@ -3,9 +3,8 @@
 testing
 - splash, login, signup
 
-1. Splash Pages
-- Add more html/css
-- Nav Bar [Henry]
+1. signup/login
+- demo login
  
 2. Boards Page 
 - Nav bar **[Ryan in progress]** 
